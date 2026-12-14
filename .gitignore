@@ -1,0 +1,4 @@
+build/
+tests/zram/zram_unit
+*.o
+*.stamp
